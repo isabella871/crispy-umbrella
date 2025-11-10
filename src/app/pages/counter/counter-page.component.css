@@ -1,0 +1,9 @@
+button{
+  padding: 8px;
+}
+
+div{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
